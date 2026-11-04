@@ -227,7 +227,7 @@ export function ServicesShowcase() {
         <div className="relative mx-auto flex w-full max-w-[1440px] flex-col gap-6 px-5 md:flex-row md:items-end md:justify-between md:px-10">
           <div>
             <Eyebrow light>Services</Eyebrow>
-            <RevealLines lines={['Ways we', <em key="s" className="text-brass">serve you.</em>]} className="display mt-5 text-[clamp(2.25rem,4.5vw,4rem)] text-pearl" />
+            <RevealLines lines={['Ways we', <em key="s" className="text-brass"> serve you.</em>]} className="display mt-5 text-[clamp(2.25rem,4.5vw,4rem)] text-pearl" />
           </div>
           <div data-reveal className="max-w-md md:pb-3">
             <p className="leading-relaxed text-pearl/72">Coaching, training, camps and sacred services — offered by the Gurukula to families, educators and institutions.</p>
