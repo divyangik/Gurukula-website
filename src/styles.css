@@ -4,6 +4,12 @@
    Bhaktivedanta Gurukula — Peacock Teal · Antique Brass · Pearl
    ───────────────────────────────────────────────────────────── */
 
+/* ── Balaram (supplied font) ───────────────────────────────── */
+@font-face { font-family: "Balaram"; src: url("/fonts/balaram-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Balaram"; src: url("/fonts/balaram-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Balaram"; src: url("/fonts/balaram-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Balaram"; src: url("/fonts/balaram-bolditalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+
 @theme {
   --color-teal: #123f43;
   --color-teal-deep: #0c2e31;
@@ -15,8 +21,8 @@
   --color-ink: #123f43;
   --color-muted: #526966;
 
-  --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Balaram", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Balaram", "Iowan Old Style", Georgia, serif;
 
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
 }

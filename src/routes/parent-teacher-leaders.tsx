@@ -1,4 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { PrabhupadaLinks } from '@/components/PrabhupadaLinks'
 import { ArrowUpRight, CalendarDays } from 'lucide-react'
 import { Photo } from '@/components/Photo'
 import { ContactActions, Eyebrow, RevealLines } from '@/components/ui'
@@ -7,6 +8,7 @@ import { EduNext, EduSectionNav, HScrollGallery, Mandala, WordMarquee } from '@/
 import { adultProgrammes, anubhuti, openDay, pilgrimagePlaces } from '@/content/education'
 
 const yatraStops = [
+  { img: '/img/education/ujjain-yatra.jpg', title: 'Ujjain Yatra', text: 'Temple darshan, kirtan and shared learning with the Gurukula family at the sacred city of Ujjain.', tag: 'Madhya Pradesh' },
   { img: '/img/education/pilgrimage.jpg', title: 'Sacred hill temples', text: 'Adventure treks to hill shrines of the Sahyadris — Bhor, Panhala and Bhuleshwar.', tag: 'Maharashtra' },
   { img: '/img/sports/dhavaleshwar-trek-3.jpg', title: 'On the yatra trail', text: 'Pandharpur, Dehu and Kolhapur — walking in the footsteps of the Varkari saints, with kirtan along the way.', tag: 'Saint traditions' },
   { img: '/img/festivals/deity-worship-2.jpg', title: 'ISKCON Juhu & NVCC', text: 'Temple darshan, seva and association with devotees in Mumbai and Pune.', tag: 'Temples' },
@@ -163,6 +165,12 @@ function Page() {
             </p>
           </div>
           <ContactActions />
+        </div>
+      </section>
+
+      <section className="bg-sand py-16 text-center md:py-20">
+        <div className="mx-auto max-w-3xl px-5">
+          <PrabhupadaLinks />
         </div>
       </section>
 

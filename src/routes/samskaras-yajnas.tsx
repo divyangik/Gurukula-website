@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { Flame, Music2, Flower2 } from 'lucide-react'
 import { ChipCloud, Mandala, MoreServices, useScrollProgress } from '@/components/services'
 import { ContactActions } from '@/components/ui'
+import { Photo } from '@/components/Photo'
 import { AfterHero, ClosingCTA, FeatureCard, PhotoDuo, Petals, SectionHead, ServiceEmblem, ServiceHero, StatBand, Wave, ServiceSectionNav } from '@/components/service-kit'
 import { communityService, sacredServices, samskaras, serviceHead } from '@/content/services'
 
@@ -84,6 +85,24 @@ function Page() {
             <div className="mt-8">
               <ChipCloud items={communityService} />
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden bg-pearl py-24 md:py-32">
+        <div className="mx-auto max-w-[1440px] px-5 md:px-10">
+          <SectionHead eyebrow="From the Gurukula" lines={['Rites, as we', <em key="r" className="text-[#8a6f3c]">perform them.</em>]} big />
+          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { src: '/img/samskaras/upanayana.jpg', alt: 'A boy bowing to his parents during an upanayana ceremony' },
+              { src: '/img/samskaras/sanskar.jpg', alt: 'Families and students seated around the sacred fire for a samskara' },
+              { src: '/img/samskaras/ritual-2.jpg', alt: 'A yajna arena laid out with mats, flowers and offerings' },
+              { src: '/img/samskaras/ritual-3.jpg', alt: 'Teachers and students arranging offerings for a puja' },
+            ].map((p) => (
+              <figure key={p.src} className="group relative aspect-[4/5] overflow-hidden rounded-3xl border border-brass/25 bg-sand shadow-[0_30px_60px_-40px_rgba(18,63,67,0.6)]">
+                <Photo src={p.src} alt={p.alt} widths={[480, 800]} width={800} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 90vw" className="h-full w-full object-cover transition-transform duration-[1.6s] ease-[var(--ease-silk)] group-hover:scale-105" />
+              </figure>
+            ))}
           </div>
         </div>
       </section>

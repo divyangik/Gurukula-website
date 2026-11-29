@@ -25,8 +25,19 @@ export const governingBody: Person[] = [
     ],
   },
   {
+    name: 'Shri Gopal S. Agrawal',
+    role: 'Trustee & Secretary · Balaji Empowerment Services Trust',
+    img: '/img/teachers/gopal-agrawal.jpg',
+    bio: [
+      'Shri Gopal S. Agrawal is the Founder-Director of GSA Fin Ventures Private Limited, Pune. He holds a degree in Production Engineering from Akola and an MBA from the University of Mumbai. Since 2003, he has gained wide experience in corporate finance, share broking, banking and entrepreneurship.',
+      'In 2016, he established GSA Fin Ventures on the principles of “Genuine, Structured, Aligned”. Today, the firm enjoys the trust of nearly 500 families in their long-term wealth creation. He is known for his integrity, patient guidance and commitment to clients’ interests.',
+      'Shri Agrawal has devoted time to teaching and to the service of cows at a Gaushala. His association with ISKCON has had a lasting influence on his life and values. He, his family and his company actively participate in various ISKCON service initiatives. He consistently contributes to social and religious causes through financial support and voluntary service.',
+      'He believes that professional success finds its true meaning in trust, values and service to society. He is trustee of Balaji Empowerment Services Trust that supports Bhaktivedanta Gurukula and Learning Center in a major way.',
+    ],
+  },
+  {
     name: 'Mala Bajaj',
-    role: 'Trustee',
+    role: 'Trustee & Treasurer',
     img: '/img/teachers/mala2.jpg',
     bio: [
       'Mala Bajaj, a distinguished trustee, is a woman of grace. She plays a pivotal role both as a homemaker and as a trusted advisor to her husband in his real estate business ventures. Known for her compassion and generosity, she provides unwavering support to the less fortunate and ensures the well-being of those under her care. Deeply spiritual and a devoted lover of Bharatiya Sanskriti, she embodies the values of tradition, kindness, and elegance in all aspects of her life.',
@@ -36,7 +47,7 @@ export const governingBody: Person[] = [
 
 export const teachers: Person[] = [
   {
-    name: 'HG Bal Govind Das',
+    name: 'Bāla Govinda Dāsa',
     img: '/img/teachers/bal-govinda-das.jpg',
     bio: [
       'Bāla Govinda Dāsa (B.E. Mech, M.Ed.) is an educator and coach with 27+ years of experience. Joining ISKCON in 1996, he has founded 12 leadership training communities and empowers children, youth, parents, and educators through spiritual and educational initiatives. He has served as Director of Bhaktivedanta Gurukula, Vice President of ISKCON Pune, and Chairman of Balaji Empowerment Services Trust, excelling in leadership training, curriculum development, and strategic implementation.',
@@ -71,13 +82,6 @@ export const teachers: Person[] = [
     ],
   },
   {
-    name: 'Dhirendra Jagtap',
-    img: '/img/teachers/dhirendra-jagtap.jpg',
-    bio: [
-      'An Electrical engineer, worked for almost 20 years in MNCs like Thermax Ltd. and Tata Honeywell Automation India Pvt. Ltd. in Projects and Design. At the peak of his career, switched to his own preference as an entrepreneur in Financial Planning and Investment Consultant. He was a visiting lecturer in Bharti Vidyapeeth teaching Financial Management to MBA students. Currently serving as teacher in Bhaktivedanta Gurukula for 6th Standard students.',
-    ],
-  },
-  {
     name: 'HG Parameshwar Hriday Das',
     img: '/img/teachers/hg-parameshwar-hriday-das.jpg',
     bio: [
@@ -96,6 +100,20 @@ export const teachers: Person[] = [
     img: '/img/teachers/vedanti.jpg',
     bio: [
       'Vedantee Keshav Pandit completed B. com. from Pune University. Has a Diploma in Fashion Designing from IITC, Pune. She is excellent at many art forms like jewellery design, dress design, flower decoration, knitting and crochet design. Currently she is a Teacher at Bhaktivedanta Gurukula, Dalimb.',
+    ],
+  },
+  {
+    name: 'Ganashraya Nitai Dasa',
+    img: '/img/teachers/ganashraya-nitai-dasa.jpg',
+    bio: [
+      'Ganashraya Nitai Dasa is an educator from Raichur, Karnataka, with academic qualifications in Mathematics, Science, and Education. He holds a B.Sc. in Electronics, Mathematics, and Computer Science, an M.Sc. in Mathematics, and a B.Ed. He is passionate about teaching and creating a positive, engaging learning environment. His strengths include effective classroom management, clear communication, student motivation, lesson planning, and simplifying complex concepts to make learning easy and enjoyable.',
+    ],
+  },
+  {
+    name: 'Chandrakant Godbole',
+    img: '/img/teachers/chandrakant-godbole.jpg',
+    bio: [
+      'Chandrakant Godbole is a B.Sc. Information Technology graduate with over 15 years of experience in the IT industry, having worked with organisations such as TCS, Capgemini and BMC Software. Alongside his corporate career, he has been associated with social initiatives focused on children’s education and welfare, including CRY and Bal Shikshan Seva Samiti’s School Bag Initiative. His association with ISKCON and exposure to various Gurukuls further strengthened his interest in value-based education. He believes in nurturing children through a balanced approach that integrates academic excellence, practical learning, good character and spiritual values.',
     ],
   },
 ]

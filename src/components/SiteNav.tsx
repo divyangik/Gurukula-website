@@ -4,15 +4,15 @@ import { ChevronDown, Menu, X, ArrowUpRight } from 'lucide-react'
 import { navGroups } from '@/content/site'
 import { Photo } from '@/components/Photo'
 
-/** Site logo — the supplied favicon.svg (public/favicon.svg). */
+/** Site logo — the BVG emblem (public/logo.jpeg). */
 export function LogoMark({ className = '' }: { className?: string }) {
-  return <img src="/favicon.svg" alt="" aria-hidden="true" width={48} height={48} className={className} />
+  return <img src="/public/logo.jpeg" alt="Bhaktivedanta Gurukula logo" width={512} height={512} className={className} />
 }
 
 export function Wordmark({ light = true }: { light?: boolean }) {
   return (
     <span className={`flex items-center gap-3 ${light ? 'text-pearl' : 'text-teal'}`}>
-      <LogoMark className="h-11 w-11 shrink-0 rounded-[10px] shadow-[0_6px_18px_-8px_rgba(0,0,0,0.6)] ring-1 ring-brass/40" />
+      <LogoMark className="h-12 w-12 shrink-0 rounded-full bg-white shadow-[0_6px_18px_-8px_rgba(0,0,0,0.6)] ring-1 ring-brass/40" />
       <span className="flex flex-col leading-none">
         <span className="font-display text-[1.45rem] font-semibold tracking-tight">Bhaktivedanta</span>
         <span className="mt-1 text-[0.6rem] font-bold uppercase tracking-[0.34em] opacity-75">Gurukula · Education</span>

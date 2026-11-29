@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowDown } from 'lucide-react'
 import { Photo } from '@/components/Photo'
+import { PrabhupadaLinks } from '@/components/PrabhupadaLinks'
 import { prabhupadaTimeline } from '@/content/home'
 
 /** Native sticky photography follows the five chapters without trapping scroll. */
@@ -93,6 +94,7 @@ export function InspirationStory() {
       <div className="border-t border-brass/20 px-5 py-12 text-center md:py-16">
         <p className="font-display text-3xl text-brass-soft md:text-4xl">A legacy that lives on.</p>
         <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-pearl/70">His teachings continue to guide our students in a life of wisdom, devotion and service.</p>
+        <PrabhupadaLinks dark className="mt-10" />
       </div>
     </section>
   )

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { CSSProperties, KeyboardEvent, PointerEvent as ReactPointerEvent } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { ChevronLeft, ChevronRight, Drama, Flame, Leaf, Mountain, Music, Music2, Pause, PersonStanding, Play, Plus, Sparkles } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Drama, Flame, Hammer, Leaf, Mountain, Music, Music2, Pause, PersonStanding, Play, Plus, Sparkles, Users } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Photo } from '@/components/Photo'
 import { AdmissionsCTA, Eyebrow, RevealLines, useLightbox, type GalleryImage } from '@/components/ui'
@@ -80,6 +80,8 @@ const heroLinks = [
   { id: 'festivals', label: 'Festivals', Icon: Sparkles },
   { id: 'yajna', label: 'Yajna', Icon: Flame },
   { id: 'goshala', label: 'Goshala', Icon: Leaf },
+  { id: 'skills', label: 'Skills & Crafts', Icon: Hammer },
+  { id: 'community', label: 'Community', Icon: Users },
 ]
 
 function ActivitiesHero() {
@@ -190,10 +192,12 @@ const groupIcons: Record<string, LucideIcon> = {
   festivals: Sparkles,
   yajna: Flame,
   goshala: Leaf,
+  skills: Hammer,
+  community: Users,
 }
 
 /** Section backgrounds, in page order. The stage (arts) always gets its own dark look. */
-const tones = ['bg-pearl', 'bg-sand', 'stage', 'bg-pearl', 'dark', 'bg-sand'] as const
+const tones = ['bg-pearl', 'bg-sand', 'stage', 'bg-pearl', 'dark', 'bg-sand', 'bg-pearl', 'bg-sand'] as const
 
 const pad = (n: number) => String(n).padStart(2, '0')
 

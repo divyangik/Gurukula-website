@@ -28,10 +28,10 @@ export const history =
 
 export const facts = [
   {
-    figure: '10,000',
+    figure: '10,000 ',
     unit: 'students trained',
     title: 'Youth Empowerment programs',
-    text: '10 youth training ashramas across India and 10,000 students trained till date in various courses.',
+    text: '10 youth training ashramas across India and 10,000 students trained till date in various courses (since 1996-2012 / ashramas established across I).',
   },
   {
     figure: '2014',

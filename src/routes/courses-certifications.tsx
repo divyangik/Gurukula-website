@@ -25,8 +25,8 @@ function Page() {
         crumb="Courses & Certifications"
         title={['Courses &', 'Certifications']}
         intro="Structured courses and certifications are being prepared. Until they open, there is already a lot to learn from."
-        image="/img/academic-study/academic-study-2.jpg"
-        imageAlt="Students in class"
+        image="/img/education/courses.jpg"
+        imageAlt="Students studying together in a hall at the Gurukula"
         position="center 40%"
         chips={['Seekers', 'Educators']}
       />

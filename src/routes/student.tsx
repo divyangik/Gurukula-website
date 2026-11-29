@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
+import { PrabhupadaLinks } from '@/components/PrabhupadaLinks'
 import { Check } from 'lucide-react'
 import { Photo } from '@/components/Photo'
 import { AdmissionsCTA, Eyebrow, GalleryTile, RevealLines, useLightbox } from '@/components/ui'
@@ -132,6 +133,12 @@ function Page() {
       </section>
 
       <AdmissionsCTA title={['Begin the', 'journey here.']} />
+      <section className="bg-sand py-16 text-center md:py-20">
+        <div className="mx-auto max-w-3xl px-5">
+          <PrabhupadaLinks />
+        </div>
+      </section>
+
       <EduNext current="/student" />
       {node}
     </>

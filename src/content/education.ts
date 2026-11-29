@@ -89,7 +89,7 @@ export const seekerPaths = [
   {
     title: 'Spiritual Pilgrimage',
     text: 'Guided yatras to sacred places of Maharashtra and beyond — adventure treks, temple visits, kirtan and the stories that bring each place to life.',
-    img: '/img/education/pilgrimage.jpg',
+    img: '/img/education/ujjain-yatra.jpg',
     to: '/parent-teacher-leaders',
     cta: 'See the yatras',
   },
@@ -237,13 +237,13 @@ export const adultProgrammes = [
     title: 'Teacher Training',
     audience: 'For educators',
     text: 'Equips educators with tools to inspire and nurture students through Vedic principles. Combining modern pedagogy with Vedic wisdom, the training focuses on effective teaching methods, classroom management and personal development.',
-    img: '/img/education/teacher-training.jpg',
+    img: '/img/education/teacher-student-bond.jpg',
   },
   {
     title: 'Parenting & Homeschoolers’ Course',
     audience: 'For families',
     text: 'Empowers families to create a Krishna conscious, value-based learning environment. Practical guidance, panchakosha vikas insights and interactive sessions help parents build character, academic excellence and spiritual growth at home.',
-    img: '/img/education/parenting.jpg',
+    img: '/img/education/parenting-course.jpg',
   },
   {
     title: 'Leadership Training Course',
@@ -391,7 +391,7 @@ export const podcastSeries = [
   {
     title: 'The Art of Parenting',
     text: 'Raising children with values, presence and devotion — practical conversations for parents of every age group.',
-    img: '/img/education/parenting.jpg',
+    img: '/img/education/parent-student-bond.jpg',
     topics: ['Screen time and attention', 'Discipline with love', 'Homeschooling foundations'],
   },
   {

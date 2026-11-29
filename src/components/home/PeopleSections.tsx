@@ -22,8 +22,7 @@ function ReadMore({ paragraphs, className = '', buttonClass = '' }: { paragraphs
   )
 }
 
-/** The Director already has his own card above, so he is not repeated in the grid. */
-const educators = teachers.filter((t) => !governingBody.some((g) => g.img === t.img))
+const educators = teachers
 
 const teacherTones = [
   { bg: '#123f43', text: '#f5f0e7' },
@@ -39,27 +38,25 @@ export function TeamSection() {
   return (
     <section id="team" aria-labelledby="team-title" className="bg-pearl py-24 md:py-36">
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="grid gap-8 md:grid-cols-[1fr_1.4fr] md:items-end">
-          <div>
-            <Eyebrow>Our Team</Eyebrow>
-            <RevealLines lines={['The hands that', <em key="g" className="text-[#8a6f3c]"> guide them.</em>]} className="display mt-5 text-[clamp(2.5rem,5vw,4.5rem)] text-teal" />
-          </div>
-          <p data-reveal className="max-w-xl leading-relaxed text-muted md:justify-self-end">
+        <div>
+          <Eyebrow>Our Team</Eyebrow>
+          <RevealLines lines={[<>The hands that<em className="text-[#8a6f3c]"> guide them.</em></>]} className="display mt-5 text-[clamp(2rem,5.2vw,4.5rem)] md:whitespace-nowrap text-teal" />
+          <p data-reveal className="mt-6 max-w-2xl leading-relaxed text-muted">
             Educators, engineers, architects and devotees — a team that blends professional excellence with spiritual depth to nurture every student.
           </p>
         </div>
 
         {/* Governing body */}
-        <div className="mt-16 grid gap-8 md:grid-cols-2">
+        <div className="mt-16 grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {governingBody.map((p, i) => (
-            <article key={p.name} data-reveal style={{ ['--d' as string]: `${i * 0.12}s` }} className="grid gap-6 rounded-3xl border border-teal/15 bg-sand/50 p-7 sm:grid-cols-[10rem_1fr] md:p-9">
-              <div className="w-40 overflow-hidden rounded-2xl sm:w-auto">
+            <article key={p.name} data-reveal style={{ ['--d' as string]: `${i * 0.12}s` }} className="flex h-full flex-col gap-6 rounded-3xl border border-teal/15 bg-sand/50 p-7 md:p-8">
+              <div className="w-40 shrink-0 overflow-hidden rounded-2xl">
                 <Photo src={p.img} alt={`Portrait of ${p.name}`} ratio={1.2} position="top" width={400} widths={[300, 500]} sizes="(min-width: 768px) 12rem, 60vw" className="aspect-[5/6] w-full object-cover" style={{ objectPosition: 'center 20%' }} />
               </div>
               <div>
                 <h3 className="font-display text-2xl font-medium text-teal">{p.name}</h3>
                 {p.role && <p className="eyebrow mt-2 !text-[0.62rem] text-[#8a6f3c]">{p.role}</p>}
-                <p className="mt-4 text-sm leading-relaxed text-muted">{p.bio[0]}</p>
+                <ReadMore paragraphs={p.bio} className="mt-4 text-sm leading-relaxed text-muted" buttonClass="text-[#8a6f3c] hover:text-teal" />
               </div>
             </article>
           ))}
