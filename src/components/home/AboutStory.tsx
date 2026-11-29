@@ -261,7 +261,7 @@ function ChapterHistory() {
           <figure data-reveal className="my-14 border-l-2 border-brass pl-8">
             <p className="font-display text-[clamp(2.2rem,4vw,3.5rem)] italic leading-none text-teal">yogaḥ karmasu kauśalam</p>
             <figcaption className="mt-4 text-sm leading-relaxed text-muted">
-              The Bhagavad Gita gives natural art of work. By practising these principles, one receives opulence abundance and loving harmonious relationships.
+              The Bhagavad Gita gives natural art of work. By practising these principles, one receives opulence, abundance and loving harmonious relationships.
             </figcaption>
           </figure>
 
@@ -279,7 +279,7 @@ function ChapterHistory() {
             {[
               { year: '2014', title: 'Bhaktivedanta Vidyashrama', text: 'Started in Pune; still functional as a support school to date.' },
               { year: '2017', title: 'The Gurukula is founded', text: 'Started with 5 students at Shikrapur, Pune, and eventually shifted to Uruli Kanchan.' },
-              { year: 'Today', title: 'A living community', text: '50 students and 10 teachers.' },
+              { year: 'Today', title: 'A living community', text: '60 students and 10 teachers.' },
             ].map((m, i) => (
               <li key={m.year} data-reveal style={{ ['--d' as string]: `${0.1 + i * 0.18}s` }} className="relative pb-9 last:pb-0">
                 <span className="ab-step__dot" style={{ boxShadow: '0 0 0 5px var(--color-sand)' }} aria-hidden />

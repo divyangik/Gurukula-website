@@ -18,7 +18,7 @@ function Page() {
         index="04"
         crumb="Camps & Workshops"
         title={['Camps &', 'Workshops']}
-        intro="Camps run throughout the year, with lodging and boarding on the Gurukula campus. Come for a weekend and live the rhythm of Vedic culture."
+        intro="On demand camps run throughout the year, with lodging and boarding at the Gurukula campus. Come for a weekend and live the rhythm of Vedic culture."
         image="/img/sports/dhavaleshwar-trek-1.jpg"
         imageAlt="Children trekking near Dhavaleshwar"
         position="center 55%"

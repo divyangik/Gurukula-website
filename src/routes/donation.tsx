@@ -29,7 +29,7 @@ const cashItems: CashItem[] = [
   { id: 'student-year', title: 'Sponsor a student', period: '1 year', amount: 120000, Icon: GraduationCap, accent: 'brass' },
   { id: 'anna-day', title: 'Annadaan', period: '1 day', amount: 6000, Icon: UtensilsCrossed, accent: 'saffron' },
   { id: 'anna-month', title: 'Annadaan', period: '1 month', amount: 180000, Icon: UtensilsCrossed, accent: 'saffron' },
-  { id: 'sastra', title: 'Sastra Daan', period: 'Sacred books', amount: 500, Icon: BookOpen, accent: 'brass' },
+  { id: 'sastra', title: 'Bhagavat Gita / Sastra Daan', period: 'Sacred books', amount: 500, Icon: BookOpen, accent: 'brass' },
   { id: 'vigraha', title: 'Vigraha Seva', period: 'Deity service', amount: 15000, Icon: Flame, accent: 'saffron' },
 ]
 

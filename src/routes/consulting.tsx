@@ -18,7 +18,7 @@ function Page() {
         index="02"
         crumb="Consulting"
         title={['Consulting for', 'educators']}
-        intro="We help educators and parents raise children aged 7 to 18 into service-minded people — and help the institutions that serve them to do it well."
+        intro="We help educators and parents raise children aged 7 to 18 into servant leaders — and help the institutions that serve them to do it well."
         image="/img/academic-study/academic-study-1.jpg"
         imageAlt="Students studying at the Gurukula"
         position="center 40%"

@@ -32,7 +32,7 @@ function Page() {
         parent={{ label: 'Education', to: '/education' }}
         wave="text-pearl"
         chips={['Five stages', 'Five streams']}
-        title={['Growing,', 'stage by stage.']}
+        title={['Be a Sage,', 'page by page.']}
         intro="A gurukula education is a journey of the whole person. Five Shiksha stages mark how a student matures — in practice, character, learning and service."
         image="/img/academic-study/academic-study.jpg"
         imageAlt="Gurukula students studying with their teacher"
